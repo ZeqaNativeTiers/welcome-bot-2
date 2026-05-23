@@ -1,0 +1,14 @@
+{
+  "name": "zeqa-welcome-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.68",
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.5.0"
+  }
+}
